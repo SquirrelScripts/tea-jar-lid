@@ -1,0 +1,1 @@
+This file is a write access test. It is safe to delete.
